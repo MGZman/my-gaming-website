@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GameSite – Get in Touch</title>
+  <meta name="description" content="Contact the GameSite team with questions, feedback, or support requests.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">GameSite</a>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="games page.html">Games</a></li>
+          <li><a href="news page.html">News</a></li>
+          <li><a href="community page.html">Community</a></li>
+          <li><a href="contact page.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" role="search">
+          <label for="search" class="visually-hidden">Search games and news</label>
+          <input type="search" id="search" name="search" placeholder="Search...">
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p class="page-intro">Have a question, feedback, or need support? Fill out the form below and we’ll get back to you as soon as possible.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="trending">
+      <div class="container">
+        <div class="contact-wrapper">
+
+          <!-- Contact Form -->
+          <div class="contact-form-container">
+            <h2>Send a Message</h2>
+
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What is this about?">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+
+            <!-- Success Message (hidden by default) -->
+            <div id="form-success" class="form-success" hidden>
+              Thank you for your message! We’ll get back to you soon.
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2>Other Ways to Reach Us</h2>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> support@gamesite.example</li>
+              <li><strong>Discord:</strong> <a href="https://discord.com/" target="_blank" rel="noopener noreferrer">Join our server</a></li>
+              <li><strong>Twitter/X:</strong> <a href="https://x.com/" target="_blank" rel="noopener noreferrer">@GameSite</a></li>
+            </ul>
+            <p style="margin-top: 1.5rem; color: var(--color-text-muted); line-height: 1.6;">
+              We typically respond within 1–2 business days.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>About</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="contact page.html">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="https://discord.com/" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.reddit.com/r/gaming/" target="_blank" rel="noopener noreferrer">Reddit</a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer">Twitter/X</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>More</h3>
+        <ul>
+          <li><a href="games page.html">Browse Games</a></li>
+          <li><a href="community page.html">Forums</a></li>
+          <li><a href="news page.html">Latest News</a></li>
+          <li><a href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer">Where to Buy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 GameSite. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', isOpen);
+      toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+    });
+
+    // Contact form handling
+    const form = document.getElementById('contact-form');
+    const successMessage = document.getElementById('form-success');
+
+    form.addEventListener('submit', function(event) {
+      event.preventDefault(); // Prevent page reload
+
+      // Hide the form and show success message
+      form.hidden = true;
+      successMessage.hidden = false;
+    });
+  </script>
+
+</body>
+</html>
